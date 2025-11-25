@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="all.js"></script>
+</head>
+<body>
+   <header>
+        <nav class="navbar navbar-expand-md navbar-light bg-light">
+            <div class="container-fluid">
+              <!-- 品牌 -->
+    <a class="navbar-brand" href="#">閱界 ReadZone</a>
+
+ 
+
+    <!-- 漢堡按鈕（手機版） -->
+    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- 導覽選單 -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+      <ul class="navbar-nav flex-md-row text-center">
+        <li class="nav-item">
+          <a class="nav-link px-3" href="index.html">首頁</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3" href="product.html">所有書籍</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+            <i class="bi bi-cart3"></i>
+            <span id="cartCount" class="badge bg-danger rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+            </div>
+        </nav>
+    </header>
+    <main class="container mt-4">
+        <h2 class="d-flex justify-content-center mt-3">熱門書庫</h2>
+        <select class="form-select-sm ms-5 productSelect " aria-label="Default select example">
+            <option selected value="all">全部分類</option>
+
+            <option value="參考書">參考書</option>
+            <option value="小說">小說</option>
+            <option value="漫畫">漫畫</option>
+        </select>
+        <div class="row row-cols-md-4 row-cols-1 g-3 mx-3 mt-3 productWrap">
+            <div class="col ">
+                <img src="https://img.91app.com/webapi/imagesV3/Original/SalePage/7683554/2/638918606140700000?v=1&quality=30" class="card-img-top" alt="...">
+                <div class="card-body " style="width: 18rem;">
+                    <p >參考書</p>
+                    <h5 class="card-title">高效學習原子習慣</h5>
+                    <p class="card-text">NT$ 380</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+           <div class="col">
+                <img src="https://img.91app.com/webapi/imagesV3/Original/SalePage/10061326/0/638996856030630000?v=1" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;" style="width: 18rem;">
+                    <p >參考書</p>
+                    <h5 class="card-title">退休後，錢從哪裡來？</h5>
+                    <p class="card-text">NT$ 316</p>
+                    <a href="#" class="btn btn-primary">加入購物車</a>
+                </div>
+                
+            </div>
+            <div class="col">
+                <img src="https://cdn.kingstone.com.tw/book/images/product/20186/2018611836282/2018611836282m.jpg" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;">
+                    <p >漫畫</p>
+                    <h5 class="card-title">異世界食堂 Vol.5</h5>
+                    <p class="card-text">NT$ 130</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+            <div class="col">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4hf8GXOBNA4G1p7yXKOQDBwvLpzl2ghXAdA&s" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;">
+                    <p >參考書</p>
+                    <h5 class="card-title">第一次學 Python 就上手</h5>
+                    <p class="card-text">NT$ 550</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+       
+            <div class="col">
+                <img src="https://img.91app.com/webapi/imagesV3/Original/SalePage/8519154/0/638996702941770000?v=1" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;">
+                    <p >漫畫</p>
+                    <h5 class="card-title">葬送的芙莉蓮 (9)</h5>
+                    <p class="card-text">NT$ 110</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+            <div class="col">
+                <img src="https://img.91app.com/webapi/imagesV3/Original/SalePage/8054934/0/638996677668530000?v=1" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;">
+                    <p >小說</p>
+                    <h5 class="card-title">便利店人間</h5>
+                    <p class="card-text">NT$ 300</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+            <div class="col">
+                <img src="https://img.91app.com/webapi/imagesV3/Original/SalePage/10919494/0/638996939458900000?v=1" class="card-img-top" alt="...">
+                <div class="card-body" style="width: 18rem;">
+                    <p >參考書</p>
+                    <h5 class="card-title">多益金色證書攻略</h5>
+                    <p class="card-text">NT$ 480</p>
+                    <a href="#" class="btn btn-primary ">加入購物車</a>
+                </div>
+                
+            </div>
+        </div>
+        <div id="cartModal" class="modal fade" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">🛒 購物車</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul id="cartList" class="list-group"></ul>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-danger" id="clearCart">清空購物車</button>
+        <a href="cart.html" class="btn btn-primary">前往結帳</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+        
+    </main> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>   
+</body>
+<footer>
+    <div class="container-fluid bg-light text-center p-3 mt-4">
+        &copy; 2024 閱界 ReadZone. All rights reserved.
+    </div>
+</footer>
+</html>

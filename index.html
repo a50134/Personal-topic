@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>閱界 ReadZone - 網路書店</title>
+    <!-- CSS only -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+ <link rel="stylesheet" href="index.css">   
+<script src="all.js"></script>
+</head>
+<body>
+    <header>
+<nav class="navbar navbar-expand-md navbar-light bg-light">
+  <div class="container-fluid">
+    <!-- 品牌 -->
+    <a class="navbar-brand" href="#">閱界 ReadZone</a>
+
+ 
+
+    <!-- 漢堡按鈕（手機版） -->
+    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- 導覽選單 -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+      <ul class="navbar-nav flex-md-row text-center">
+        <li class="nav-item">
+          <a class="nav-link px-3" href="index.html">首頁</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3" href="product.html">所有書籍</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3" href="#" data-bs-toggle="modal" data-bs-target="#cartModal">
+            <i class="bi bi-cart3"></i>
+            <span id="cartCount" class="badge bg-danger rounded-pill ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+
+  </div>
+  <div id="cartModal" class="modal fade" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">🛒 購物車</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul id="cartList" class="list-group"></ul>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-danger" id="clearCart">清空購物車</button>
+        <a href="cart.html" class="btn btn-primary">前往結帳</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</nav>
+
+    </header>
+    <main class="my-4 px-3 px-md-5">
+        <div class="container">
+            <div class="row  g-4 align-items-center" >
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <h1>在文字的邊境，<br>遇見未知的自己。</h1>
+                    <p>精選年度好書，為忙碌的生活開一扇窗。<br>簡單明瞭的閱讀提案，現在就開始您的探索旅程。</p>
+                    <button type="button" class="btn btn-info" ><a href="product.html" style="text-decoration-line: none;">立即選購書籍</a></button>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                      <div class="carousel-inner">
+                        <div class="carousel-item active">
+                          <img src="https://images.unsplash.com/photo-1572182089776-834efac90c18?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                          <img src="https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                          <img src="https://images.unsplash.com/photo-1741491067058-2ec44837a4a1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100" alt="...">
+                        </div>
+                      </div>
+                      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                      </button>
+                      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                      </button>
+                    </div>
+                </div>
+            </div> 
+        </div> 
+    </main>
+ <!-- JavaScript Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>   
+</body>
+<footer>
+    <div class="container-fluid bg-light text-center p-3 mt-4">
+        &copy; 2024 閱界 ReadZone. All rights reserved.
+    </div>
+</footer>
+</html>

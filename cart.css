@@ -1,0 +1,13 @@
+@media (max-width: 576px) {
+  table th, table td {
+    font-size: 0.875rem; /* Bootstrap fs-6 */
+    word-break: break-word;
+    white-space: normal;
+  }
+}
+
+
+.btn-sm {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
